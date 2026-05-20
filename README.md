@@ -22,12 +22,12 @@ It works for **coding**, **business processes**, **marketing campaigns**, and
 | 5 | **T**est    | Tune       | Does it work, and what did we learn? |
 
 ```
- ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐
- │ 1.CLARIFY│ → │ 2.RECORD │ → │ 3.ASSEMBLE│ → │ 4.FORGE  │ → │ 5.TEST   │
- │  (Frame) │   │  (Spec)  │   │  (Plan)   │   │ (Execute)│   │ & TUNE   │
- └──────────┘   └──────────┘   └──────────┘   └──────────┘   │(Validate/│
-      ▲                                                       │ Iterate) │
-      └───────────────────────────────────────────────────────┴──────────┘
+ ┌──────────┐   ┌──────────┐   ┌──────────────┐   ┌──────────┐   ┌──────────┐
+ │ 1.CLARIFY│ → │ 2.RECORD │ → │  3.ASSEMBLE  │ → │ 4.FORGE  │ → │ 5.TEST   │
+ │  (Frame) │   │  (Spec)  │   │  (Plan)      │   │ (Execute)│   │ & TUNE   │
+ └──────────┘   └──────────┘   └──────────────┘   └──────────┘   │(Validate/│
+      ▲                                                          │ Iterate) │
+      └──────────────────────────────────────────────────────────┴──────────┘
                           (loop back to refine)
 ```
 
@@ -40,11 +40,11 @@ you learned written down so the next pass is faster.
 
 These run underneath **every** stage. They are not steps — they are foundations.
 
-- **🧠 Memory** — the project's DNA, decisions, and learnings. See
+- **Memory** — the project's DNA, decisions, and learnings. See
   [`supporting-layers/memory.md`](supporting-layers/memory.md).
-- **🧩 Skills Library** — reusable "how-to" modules the agent can load on demand. See
+- **Skills Library** — reusable "how-to" modules the agent can load on demand. See
   [`supporting-layers/skills-library.md`](supporting-layers/skills-library.md).
-- **✅ Human Gate** — a person reviews and signs off between every stage. See
+- **Human Gate** — a person reviews and signs off between every stage. See
   [`supporting-layers/human-gate.md`](supporting-layers/human-gate.md).
 
 ---
